@@ -1,0 +1,1 @@
+import{c as s,a as r,u as n,o as u}from"./index-Cr4YH9Y8.js";const m={__name:"result",setup(a){const o=n(),t=()=>{o.push("/home")};return(c,e)=>(u(),s("div",null,[r("button",{onClick:e[0]||(e[0]=l=>t())},"OK")]))}};export{m as default};

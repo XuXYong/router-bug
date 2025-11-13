@@ -1,0 +1,1 @@
+import{_ as o,c as r,a as n,o as s}from"./index-Cr4YH9Y8.js";const a={data(){return{}},methods:{goTo(){this.$router.push("/home")}},mounted(){}};function c(u,e,d,p,l,t){return s(),r("div",null,[n("button",{onClick:e[0]||(e[0]=i=>t.goTo())},"OK")])}const _=o(a,[["render",c]]);export{_ as default};
